@@ -19,7 +19,7 @@
     },
     dark: {
       title: "舊的深色衣服",
-      say: "這件深色的，洗過好多次了。舊的比較不會亂跑顏色。",
+      say: "這件深色的，洗過好多次了。舊的常常比較不會亂跑顏色。",
       honest: "真的那邊是舊牛仔褲。深，可是已經洗很久了。",
       draw: "../../art/clue-dark.jpg",
       photo: "../../photos/real-dark-old.jpg",

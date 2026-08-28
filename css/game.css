@@ -183,6 +183,12 @@ h2 { font-size: clamp(24px, 6vw, 30px); line-height: 1.3; }
   color: var(--muted);
   margin-top: 8px;
 }
+.extra-real {
+  margin-top: 12px;
+}
+.extra-real .pane {
+  max-width: 240px;
+}
 
 .choice {
   text-align: left;

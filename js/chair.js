@@ -12,10 +12,14 @@
     screw: {
       title: "螺絲",
       say: "接的地方有一顆螺絲鬆了。椅子晃，常常是這裡沒鎖緊。",
-      honest: "真的那邊是木頭上沒鎖好的螺絲。不是這把椅子接縫那一顆，可是螺絲鬆了就是這樣露出來。",
+      honest: "椅子腳接在座上的地方。這把是展示用的椅子，不是會晃的那一把。",
       draw: "../../art/clue-screw.png",
-      photo: "../../photos/real-loose-screw.jpg",
-      photoAlt: "真的：木頭上沒鎖好的螺絲，不是椅腳接縫"
+      photo: "../../photos/real-chair-joint.jpg",
+      photoAlt: "真的：展示用椅子，腳接在座上的地方，不是會晃的那一把",
+      extraPhoto: "../../photos/real-loose-screw.jpg",
+      extraAlt: "真的：木頭上的螺絲長這樣，不是椅腳接縫",
+      extraTag: "螺絲長這樣",
+      extraHonest: "木頭上的螺絲。螺絲長這樣。不是那把會晃的椅子接縫。"
     },
     floor: {
       title: "地板",
@@ -70,6 +74,18 @@
     $("#clue-draw").setAttribute("alt", "圖畫：" + c.title);
     $("#clue-photo").setAttribute("src", c.photo);
     $("#clue-photo").setAttribute("alt", c.photoAlt);
+    const extra = $("#clue-extra");
+    if (extra) {
+      if (c.extraPhoto) {
+        extra.hidden = false;
+        $("#clue-extra-photo").setAttribute("src", c.extraPhoto);
+        $("#clue-extra-photo").setAttribute("alt", c.extraAlt);
+        $("#clue-extra-tag").textContent = c.extraTag;
+        $("#clue-extra-honest").textContent = c.extraHonest;
+      } else {
+        extra.hidden = true;
+      }
+    }
     show("screen-clue");
   }
 

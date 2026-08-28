@@ -19,6 +19,7 @@
 3. 指一下是誰把顏色跑出來。答對是「新的紅衣服」。答錯不會罵，再看就好。
 4. 用小朋友的話記住規則：新的、紅的、深的，下次分開洗。
 5. 結束不是分數。是下次真的洗衣服時，站旁邊分一分。
+6. 答對以後，可以選「還想知道為什麼嗎？」。不是測驗，不想看就回家做。
 
 ## 為什麼 5–7 歲這樣做
 
@@ -29,7 +30,7 @@
 ## 圖畫跟「真的」
 
 - **圖畫**：給小朋友看故事的插畫。標了「圖畫」，不是照片。
-- **真的**：從網路上載下來的真實照片（Wikimedia Commons、Pexels）。不是電腦生出來假裝成真的圖。
+- **真的**：從網路上載下來的真實照片（Wikimedia Commons、Pexels、Flickr）。不是電腦生出來假裝成真的圖。
 - 沒找到「剛好洗成粉紅那一次」的完美照片。粉紅衣服那張，用的是真的粉紅衣服，畫面會老實講。
 
 ## 真實照片來源
@@ -43,13 +44,14 @@
 | 線索：顏色跑進水裡 | `photos/real-dye-water.jpg` | [Wikimedia：CSIRO Textile Dye in Water](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2797_Textile_Dye_in_Water.jpg)，CSIRO | CC BY 3.0 |
 
 
-| 開場：葉子軟掉 | `photos/real-wilt.jpg` | Wikimedia PeperomiaDying | 依原檔授權 |
-| 線索：土還濕 | `photos/real-wet-pot.jpg` | Pexels 澆水／噴霧 | Pexels License |
-| 線索：土的乾濕對照 | `photos/real-dry-soil.jpg` | Pexels 乾裂地（不是花盆底） | Pexels License |
+| 開場：葉子軟掉 | `photos/real-wilt.jpg` | [Wikimedia：PeperomiaDying](https://commons.wikimedia.org/wiki/File:PeperomiaDying.jpg)，Philippe Giabbanelli（作者寫 “God knows why”，不當成澆太多水的證據） | CC BY 3.0 |
+| 線索：用手摸土 | `photos/real-hands-soil.jpg` | [Pexels / cottonbro studio #4505176](https://www.pexels.com/photo/4505176/)（同一組也看過 #4505165，那張手在腿上，沒用） | Pexels License |
+| 線索：看看盆底 | `photos/real-drainage.jpg` | [Flickr：That's what I call drainage](https://www.flickr.com/photos/69745777@N00/3475348546)，Jeremy Noble（鑽出水孔，不是托盤積水） | CC BY 2.0 |
 | 線索：它站在有光的地方 | `photos/real-shade.jpg` | 窗邊植物（不是沙發後面的暗） | 依原檔授權 |
 | 開場：椅子 | `photos/real-wobbly-chair.jpg` | [Pexels / Paula Schmidt #963486](https://www.pexels.com/photo/wooden-chair-on-a-white-wall-studio-963486/) | Pexels License |
 | 線索：椅腳 | `photos/real-chair-leg.jpg` | [Pexels / Phearak Chamrien #13066137](https://www.pexels.com/photo/blue-chair-in-close-up-shot-13066137/) | Pexels License |
-| 線索：螺絲 | `photos/real-loose-screw.jpg` | [Pexels / Ron Lach #8832029](https://www.pexels.com/photo/gold-screw-on-a-wooden-surface-8832029/) | Pexels License |
+| 線索：椅腳接座 | `photos/real-chair-joint.jpg` | [Wikimedia：Hillestak chair original leg joint](https://commons.wikimedia.org/wiki/File:Hillestak_chair,_Robin_Day,_Hille,_1951,_early_version_showing_original_leg_joint.jpg)，Robin & Lucienne Day Foundation（展示用椅子，不是會晃的那一把） | CC BY-SA 4.0 |
+| 線索：螺絲長這樣 | `photos/real-loose-screw.jpg` | [Pexels / Ron Lach #8832029](https://www.pexels.com/photo/gold-screw-on-a-wooden-surface-8832029/)（只當「螺絲長這樣」，不是接縫） | Pexels License |
 | 線索：地板 | `photos/real-floor.jpg` | [Pexels / Magda Ehlers #10900708](https://www.pexels.com/photo/wooden-boards-on-the-floor-10900708/) | Pexels License |
 
 插畫在 `art/`。標「圖畫」的不會假裝是照片。
@@ -75,14 +77,16 @@ python3 -m http.server 8765
 
 ## 還薄的地方
 
-- 沒有「白衣服剛洗成粉紅」的現場照片。粉紅線索用真的粉紅衣服代替，文案有講。
-- 染料入水是紡織染料在水裡，不是家裡洗衣槽特寫。意思對，場景不是廚房。
-- 舊衣服圖畫是深色上衣，真的照片是舊牛仔褲。都是「舊的深色」，形狀不一樣。
+- 沒有「白衣服剛洗成粉紅」的現場照片。粉紅線索用真的粉紅衣服代替，文案有講。等家裡自己拍。
+- 染料入水是 CSIRO 紡織染料在水裡，不是家裡洗衣槽特寫。意思對，場景不是廚房。
+- 舊衣服圖畫是深色上衣，真的照片是舊牛仔褲。都是「舊的深色」，形狀不一樣。舊衣服文案只說「常常」比較不會跑色，不說永遠不會（靛藍還是會掉）。
 - 結束畫面的分籃圖還比較簡。
-- 植栽案：沒有「盆底積水」照片。乾裂地只拿來對乾濕；回家看自己的盆底。
-- 椅子案：沒有「家裡那把正在晃」的現場照。開場用一把站得很穩的真椅子，文案有講。
+- 植栽案：沒有「托盤積水」照片。盆底現在用鑽孔的花盆底；積在托盤裡的水，回家看自己的盆。等家裡自己拍。
+- 開場那盆是 Philippe Giabbanelli 的快不行椒草。作者寫不知道為什麼，不當成澆太多水的證據。
+- 椅子案：沒有「家裡那把正在晃」的現場照。開場用一把站得很穩的真椅子，文案有講。等家裡自己拍。
 - 椅腳那張是藍椅座、木頭腳，不是故事裡那把全木椅。
-- 螺絲那張是木板上沒鎖好的螺絲，不是椅腳接縫特寫。
+- 接縫那張是 Robin & Lucienne Day Foundation 的展示用 Hillestak，不是會晃的接縫特寫。
+- 螺絲那張只拿來給小朋友看「螺絲長這樣」。
 - 地板是木地板特寫，不是我們客廳。
 - 還沒有語音朗讀，也還沒有家裡自己拍的對照照。
 

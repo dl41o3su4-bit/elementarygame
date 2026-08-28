@@ -4,18 +4,18 @@
     soil: {
       title: "用手摸土",
       say: "土還是濕的，手指按下去會涼涼的。",
-      honest: "真的那邊是有人在澆水、土還濕。不是我們家那一盆，可是就是這樣摸。",
+      honest: "有人手在盆土裡。請回家用自己的手指按。這張不是在噴水。",
       draw: "../../art/wet-soil.png",
-      photo: "../../photos/real-wet-pot.jpg",
-      photoAlt: "真的：有人在澆植物，土是濕的"
+      photo: "../../photos/real-hands-soil.jpg",
+      photoAlt: "真的：有人手在盆土裡，不是在噴水"
     },
     pot: {
       title: "看看盆底",
       say: "下面還有水。水太多的時候，根會喘不過氣，葉子就軟掉。",
-      honest: "真的那邊是乾裂的地。我們沒找到「盆底積水」的照片，所以這張只拿來對「土的乾濕不一樣」。盆底那件事，回家看自己的盆。",
+      honest: "這是在給花盆鑽出水孔。水該從這裡流走。積在托盤裡的水，回家看自己的盆。",
       draw: "../../art/dry-soil.png",
-      photo: "../../photos/real-dry-soil.jpg",
-      photoAlt: "真的：乾裂的地，不是花盆底"
+      photo: "../../photos/real-drainage.jpg",
+      photoAlt: "真的：花盆底鑽了出水孔，不是積水"
     },
     place: {
       title: "它站在哪",
