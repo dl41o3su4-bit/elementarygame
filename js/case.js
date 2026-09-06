@@ -4,10 +4,10 @@
     pink: {
       title: "粉粉的白衣服",
       say: "這件本來是白的，洗完變粉紅了。",
-      honest: "真的那邊是一件真的粉紅衣服。不是「白的洗壞」那一張，先拿來對顏色。",
+      honest: "淺色衣服跟會掉色的衣服一起洗，顏色跑過去，整堆都變粉紅了。不是我們家洗壞的那次，可是串色就是這樣。",
       draw: "../../art/clue-pink.jpg",
-      photo: "../../photos/real-pink-tee.jpg",
-      photoAlt: "真的粉紅衣服"
+      photo: "../../photos/real-pink-laundry-sumoyra-haze.jpg",
+      photoAlt: "真的：自助洗衣店洗成粉紅的短褲、襪子和T恤，同一片粉紅"
     },
     red: {
       title: "新的紅衣服",
@@ -19,7 +19,7 @@
     },
     dark: {
       title: "舊的深色衣服",
-      say: "這件深色的，洗過好多次了。舊的比較不會亂跑顏色。",
+      say: "這件深色的，洗過好多次了。舊的常常比較不會亂跑顏色。",
       honest: "真的那邊是舊牛仔褲。深，可是已經洗很久了。",
       draw: "../../art/clue-dark.jpg",
       photo: "../../photos/real-dark-old.jpg",
