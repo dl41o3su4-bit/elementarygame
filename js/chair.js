@@ -12,14 +12,14 @@
     screw: {
       title: "螺絲",
       say: "接的地方有一顆螺絲鬆了。椅子晃，常常是這裡沒鎖緊。",
-      honest: "椅子腳接在座上的地方。這把是展示用的椅子，不是會晃的那一把。",
+      honest: "椅子腳接在座上的地方。這把是展示用的椅子，不是會晃的那一把。不是家用椅接縫特寫。",
       draw: "../../art/clue-screw.png",
       photo: "../../photos/real-chair-joint.jpg",
       photoAlt: "真的：展示用椅子，腳接在座上的地方，不是會晃的那一把",
-      extraPhoto: "../../photos/real-loose-screw.jpg",
-      extraAlt: "真的：木頭上的螺絲長這樣，不是椅腳接縫",
-      extraTag: "螺絲長這樣",
-      extraHonest: "木頭上的螺絲。螺絲長這樣。不是那把會晃的椅子接縫。"
+      extraPhoto: "../../photos/real-tighten.jpg",
+      extraAlt: "真的：有人用六角扳手把木凳接縫鎖緊，是組裝，不是家裡正在晃的那一把",
+      extraTag: "鎖緊長這樣",
+      extraHonest: "這是組裝的時候在鎖緊。不是家裡正在晃的那一把。"
     },
     floor: {
       title: "地板",

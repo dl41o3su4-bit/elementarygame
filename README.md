@@ -31,25 +31,27 @@
 
 - **圖畫**：給小朋友看故事的插畫。標了「圖畫」，不是照片。
 - **真的**：從網路上載下來的真實照片（Wikimedia Commons、Pexels、Flickr）。不是電腦生出來假裝成真的圖。
-- 沒找到「剛好洗成粉紅那一次」的完美照片。粉紅衣服那張，用的是真的粉紅衣服，畫面會老實講。
+- 粉紅串色現場已有公開照（Sumoyra Haze，CC BY 2.0），但不是我們家洗壞的那次。
+- 托盤積水已有公開照（Yam B Chhetri CC0），但不是我們家那盆椒草。家用晃椅接縫還沒找到，等家裡拍。
 
 ## 真實照片來源
 
 | 用在哪 | 檔案 | 來源 | 授權 |
 | --- | --- | --- | --- |
-| 開場：從洗衣機拿衣服（紅衣服混在白衣服裡） | `photos/real-laundry-out.jpg` | [Pexels / cottonbro studio #5901622](https://www.pexels.com/photo/man-taking-laundry-out-of-the-washing-machine-5901622/) | Pexels License |
-| 線索：粉紅衣服 | `photos/real-pink-tee.jpg` | [Wikimedia：Pink "Welders" T-Shirt](https://commons.wikimedia.org/wiki/File:Pink_%22Welders%22_T-Shirt_Worn_by_the_Welders_-_DPLA_-_b0a00013064a4280e484f55149cb7174_(page_1).jpg)（Missouri Historical Society / DPLA） | 美國公有領域標示 |
+| 開場／線索：粉紅串色現場 | `photos/real-pink-laundry-sumoyra-haze.jpg` | [Flickr / Sumoyra Haze（bay_lee777）#15659879247](https://www.flickr.com/photos/bay_lee777/15659879247/) 自助洗衣店不小心洗成粉紅。不是我們家那次。 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| 開場／線索：看看盆底（托盤積水） | `photos/real-saucer-water.jpg` | [WordPress Photo Directory / Yam B Chhetri #504678ddd2](https://wordpress.org/photos/photo/504678ddd2/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | 線索：新的紅衣服 | `photos/real-red-new.jpg` | [Wikimedia：Red T shirt "Gaillard"](https://commons.wikimedia.org/wiki/File:Red_T_shirt_%22Gaillard,_fabriqu%C3%A9_%C3%A0_Brive%22.JPG)，Le grand Cricri | CC BY-SA 3.0 |
 | 線索：舊的深色衣服 | `photos/real-dark-old.jpg` | [Wikimedia：Full Count Denim Fade](https://commons.wikimedia.org/wiki/File:Full_Count_Denim_Fade.jpg)，Coldwrld | CC BY-SA 4.0 |
 | 線索：顏色跑進水裡 | `photos/real-dye-water.jpg` | [Wikimedia：CSIRO Textile Dye in Water](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2797_Textile_Dye_in_Water.jpg)，CSIRO | CC BY 3.0 |
 
 
-| 開場：葉子軟掉 | `photos/real-wilt.jpg` | [Wikimedia：PeperomiaDying](https://commons.wikimedia.org/wiki/File:PeperomiaDying.jpg)，Philippe Giabbanelli（作者寫 “God knows why”，不當成澆太多水的證據） | CC BY 3.0 |
+| 備存：發黃椒草（不當開場「真的」主圖） | `photos/real-wilt.jpg` | [Wikimedia：PeperomiaDying](https://commons.wikimedia.org/wiki/File:PeperomiaDying.jpg)，Philippe Giabbanelli（作者寫 “God knows why”，不當成澆太多水的證據） | CC BY 3.0 |
 | 線索：用手摸土 | `photos/real-hands-soil.jpg` | [Pexels / cottonbro studio #4505176](https://www.pexels.com/photo/4505176/)（同一組也看過 #4505165，那張手在腿上，沒用） | Pexels License |
-| 線索：看看盆底 | `photos/real-drainage.jpg` | [Flickr：That's what I call drainage](https://www.flickr.com/photos/69745777@N00/3475348546)，Jeremy Noble（鑽出水孔，不是托盤積水） | CC BY 2.0 |
+| 備註：水該從這裡流走 | `photos/real-drainage.jpg` | [Flickr：That's what I call drainage](https://www.flickr.com/photos/69745777@N00/3475348546)，Jeremy Noble（鑽出水孔，不當成「看看盆底」主圖） | CC BY 2.0 |
 | 線索：它站在有光的地方 | `photos/real-shade.jpg` | 窗邊植物（不是沙發後面的暗） | 依原檔授權 |
 | 開場：椅子 | `photos/real-wobbly-chair.jpg` | [Pexels / Paula Schmidt #963486](https://www.pexels.com/photo/wooden-chair-on-a-white-wall-studio-963486/) | Pexels License |
 | 線索：椅腳 | `photos/real-chair-leg.jpg` | [Pexels / Phearak Chamrien #13066137](https://www.pexels.com/photo/blue-chair-in-close-up-shot-13066137/) | Pexels License |
+| 線索：鎖緊長這樣 | `photos/real-tighten.jpg` | [Pexels #31755424](https://www.pexels.com/photo/31755424/) 手用六角扳手鎖木凳接縫。是組裝／鎖緊，不是家裡正在晃的那一把。 | Pexels License |
 | 線索：椅腳接座 | `photos/real-chair-joint.jpg` | [Wikimedia：Hillestak chair original leg joint](https://commons.wikimedia.org/wiki/File:Hillestak_chair,_Robin_Day,_Hille,_1951,_early_version_showing_original_leg_joint.jpg)，Robin & Lucienne Day Foundation（展示用椅子，不是會晃的那一把） | CC BY-SA 4.0 |
 | 線索：螺絲長這樣 | `photos/real-loose-screw.jpg` | [Pexels / Ron Lach #8832029](https://www.pexels.com/photo/gold-screw-on-a-wooden-surface-8832029/)（只當「螺絲長這樣」，不是接縫） | Pexels License |
 | 線索：地板 | `photos/real-floor.jpg` | [Pexels / Magda Ehlers #10900708](https://www.pexels.com/photo/wooden-boards-on-the-floor-10900708/) | Pexels License |
@@ -77,18 +79,18 @@ python3 -m http.server 8765
 
 ## 還薄的地方
 
-- 沒有「白衣服剛洗成粉紅」的現場照片。粉紅線索用真的粉紅衣服代替，文案有講。等家裡自己拍。
+- 粉紅串色現場已有 Sumoyra Haze（CC BY 2.0）公開照，但不是我們家洗壞的那次。
 - 染料入水是 CSIRO 紡織染料在水裡，不是家裡洗衣槽特寫。意思對，場景不是廚房。
 - 舊衣服圖畫是深色上衣，真的照片是舊牛仔褲。都是「舊的深色」，形狀不一樣。舊衣服文案只說「常常」比較不會跑色，不說永遠不會（靛藍還是會掉）。
 - 結束畫面的分籃圖還比較簡。
-- 植栽案：沒有「托盤積水」照片。盆底現在用鑽孔的花盆底；積在托盤裡的水，回家看自己的盆。等家裡自己拍。
-- 開場那盆是 Philippe Giabbanelli 的快不行椒草。作者寫不知道為什麼，不當成澆太多水的證據。
-- 椅子案：沒有「家裡那把正在晃」的現場照。開場用一把站得很穩的真椅子，文案有講。等家裡自己拍。
+- 托盤積水已有 Yam B Chhetri（CC0）公開照，但不是我們家那盆椒草。Jeremy Noble 鑽孔只當旁邊「水該從這裡流走」。
+- 開場那盆 PeperomiaDying 備存，不當開場「真的」主圖，也不寫成一定澆太多。
+- 椅子案：家用晃椅接縫還沒找到。開場用一把站得很穩的真椅子，文案有講。等家裡自己拍。
 - 椅腳那張是藍椅座、木頭腳，不是故事裡那把全木椅。
 - 接縫那張是 Robin & Lucienne Day Foundation 的展示用 Hillestak，不是會晃的接縫特寫。
-- 螺絲那張只拿來給小朋友看「螺絲長這樣」。
+- 鎖緊照是組裝的時候在鎖緊，不是家裡正在晃的那一把。
 - 地板是木地板特寫，不是我們客廳。
-- 還沒有語音朗讀，也還沒有家裡自己拍的對照照。
+- 對齊說明見 `pr1-align-notes.md`。未併 main。
 
 ## 不要做的事
 

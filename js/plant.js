@@ -12,10 +12,14 @@
     pot: {
       title: "看看盆底",
       say: "下面還有水。水太多的時候，根會喘不過氣，葉子就軟掉。",
-      honest: "這是在給花盆鑽出水孔。水該從這裡流走。積在托盤裡的水，回家看自己的盆。",
+      honest: "托盤裡還留著水。不是我們家那盆椒草，可是積水就是這樣。",
       draw: "../../art/dry-soil.png",
-      photo: "../../photos/real-drainage.jpg",
-      photoAlt: "真的：花盆底鑽了出水孔，不是積水"
+      photo: "../../photos/real-saucer-water.jpg",
+      photoAlt: "真的：青綠塑膠盆，米色托盤裡還留著一層水。不是我們家那盆椒草。",
+      extraPhoto: "../../photos/real-drainage.jpg",
+      extraAlt: "真的：花盆底鑽了出水孔，水該從這裡流走",
+      extraTag: "水該從這裡流走",
+      extraHonest: "這是在給花盆鑽出水孔。多餘的水該從這裡流走。"
     },
     place: {
       title: "它站在哪",
@@ -70,6 +74,18 @@
     $("#clue-draw").setAttribute("alt", "圖畫：" + c.title);
     $("#clue-photo").setAttribute("src", c.photo);
     $("#clue-photo").setAttribute("alt", c.photoAlt);
+    const extra = $("#clue-extra");
+    if (extra) {
+      if (c.extraPhoto) {
+        extra.hidden = false;
+        $("#clue-extra-photo").setAttribute("src", c.extraPhoto);
+        $("#clue-extra-photo").setAttribute("alt", c.extraAlt);
+        $("#clue-extra-tag").textContent = c.extraTag;
+        $("#clue-extra-honest").textContent = c.extraHonest;
+      } else {
+        extra.hidden = true;
+      }
+    }
     show("screen-clue");
   }
 
